@@ -1,0 +1,11 @@
+# C / C++
+*.o
+*.a
+*.out
+build/
+
+# macOS
+.DS_Store
+
+# Linux
+*~
